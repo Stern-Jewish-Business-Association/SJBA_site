@@ -76,8 +76,7 @@
 }
 
 .members-overview__lead,
-.members-overview__body,
-.members-directory__intro {
+.members-overview__body {
   margin: 0;
   font-family: var(--font-sans);
   font-size: clamp(1rem, 1.5vw, 1.08rem);
@@ -354,16 +353,6 @@
   box-shadow: 0 2px 8px rgba(32, 25, 46, 0.08);
 }
 
-.members-table th:first-child,
-.members-table td:first-child {
-  width: 45%;
-}
-
-.members-table th:last-child,
-.members-table td:last-child {
-  width: 55%;
-}
-
 .members-table th {
   padding: 0.95rem 1.35rem 1rem;
   text-align: left;
@@ -415,31 +404,6 @@
   color: var(--color-brand-deep);
 }
 
-.member-email-link {
-  color: rgba(76, 13, 127, 0.88);
-  text-decoration: none;
-  font-weight: 400;
-  transition:
-    color var(--transition-medium),
-    opacity var(--transition-medium);
-}
-
-.member-email-link:hover {
-  color: var(--color-brand-deep);
-  text-decoration: underline;
-}
-
-.member-email-link:focus-visible {
-  outline: none;
-  color: var(--color-brand-deep);
-  box-shadow: var(--cta-primary-focus-ring);
-}
-
-.member-email-cell {
-  color: var(--color-muted);
-}
-
-.no-email,
 .members-count,
 .members-empty {
   font-family: var(--font-sans);
@@ -632,16 +596,6 @@
     font-size: 1.06rem;
     line-height: 1.35;
   }
-
-  .member-email-cell {
-    font-size: 0.95rem;
-    line-height: 1.45;
-  }
-
-  .member-email-link {
-    display: inline-block;
-    overflow-wrap: anywhere;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -650,7 +604,6 @@
   .semester-arrow,
   .semester-tab,
   .members-table tbody tr,
-  .member-email-link,
   .members-directory__semester-title {
     transition: none !important;
     animation: none !important;

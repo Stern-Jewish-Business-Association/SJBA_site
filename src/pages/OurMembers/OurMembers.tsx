@@ -216,10 +216,6 @@ export const OurMembers = () => {
             <h2 id="members-directory-title" ref={directoryHeadingRef}>
               Recognized members by semester
             </h2>
-            <p className="members-directory__intro">
-              Individuals listed below met the attendance threshold and earned official SJBA
-              membership.
-            </p>
           </div>
 
           <div className="members-directory__content">
@@ -289,7 +285,6 @@ export const OurMembers = () => {
                           <thead>
                             <tr>
                               <th>Name</th>
-                              <th>Email</th>
                             </tr>
                           </thead>
                           <tbody>
@@ -297,18 +292,6 @@ export const OurMembers = () => {
                               <tr key={member.id}>
                                 <td className="member-name-cell" data-label="Name">
                                   {member.firstName} {member.lastName}
-                                </td>
-                                <td className="member-email-cell" data-label="Email">
-                                  {member.email ? (
-                                    <a
-                                      href={`mailto:${member.email}`}
-                                      className="member-email-link"
-                                    >
-                                      {member.email}
-                                    </a>
-                                  ) : (
-                                    <span className="no-email">—</span>
-                                  )}
                                 </td>
                               </tr>
                             ))}
